@@ -1,0 +1,161 @@
+{
+ "format": "hutia/1",
+ "units": "mm",
+ "parts": [
+  {
+   "name": "드럼",
+   "features": [
+    {
+     "id": "f1",
+     "type": "pad",
+     "name": "돌출.1",
+     "params": {
+      "profile": "circle",
+      "w": 50.0,
+      "h": 30.0,
+      "d": 110.0,
+      "pts": [],
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0,
+      "depth": 90.0,
+      "draft": 1.0
+     },
+     "op": "union",
+     "suppressed": false
+    },
+    {
+     "id": "f2",
+     "type": "shell",
+     "name": "속 비우기.1",
+     "params": {
+      "t": 2.5,
+      "open": ">Z"
+     },
+     "op": "union",
+     "suppressed": false
+    },
+    {
+     "id": "f3",
+     "type": "pattern",
+     "name": "구멍 패턴.1",
+     "params": {
+      "d": 8.0,
+      "cx": 0.0,
+      "cy": 0.0,
+      "r": 30.0,
+      "n": 6.0,
+      "start": 0.0
+     },
+     "op": "union",
+     "suppressed": false
+    },
+    {
+     "id": "f4",
+     "type": "hole",
+     "name": "구멍.1",
+     "params": {
+      "d": 12.0,
+      "x": 0.0,
+      "y": 0.0
+     },
+     "op": "union",
+     "suppressed": false
+    }
+   ],
+   "placement": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rz": 0.0
+   },
+   "material": "투명 트라이탄(연푸른)",
+   "color": null,
+   "hidden": false
+  },
+  {
+   "name": "스크류",
+   "features": [
+    {
+     "id": "f1",
+     "type": "revolve",
+     "name": "회전.1",
+     "params": {
+      "pts": [
+       [
+        0,
+        0
+       ],
+       [
+        22,
+        0
+       ],
+       [
+        22,
+        6
+       ],
+       [
+        12,
+        10
+       ],
+       [
+        10,
+        70
+       ],
+       [
+        0,
+        70
+       ]
+      ],
+      "angle": 360.0,
+      "z": 0.0
+     },
+     "op": "union",
+     "suppressed": false
+    },
+    {
+     "id": "f2",
+     "type": "screw",
+     "name": "스크류 나선.1",
+     "params": {
+      "outer_r": 20.0,
+      "core_r": 11.0,
+      "pitch": 14.0,
+      "height": 56.0,
+      "z": 10.0
+     },
+     "op": "union",
+     "suppressed": false
+    },
+    {
+     "id": "f3",
+     "type": "pad",
+     "name": "축 사각 홈",
+     "params": {
+      "profile": "rect",
+      "w": 8.0,
+      "h": 8.0,
+      "d": 40.0,
+      "pts": [],
+      "x": 0.0,
+      "y": 0.0,
+      "z": 60.0,
+      "depth": 15.0,
+      "draft": 0.0
+     },
+     "op": "cut",
+     "suppressed": false
+    }
+   ],
+   "placement": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 3.0,
+    "rz": 0.0
+   },
+   "material": "스테인리스",
+   "color": null,
+   "hidden": false
+  }
+ ]
+}

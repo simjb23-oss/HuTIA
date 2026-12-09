@@ -1,0 +1,5 @@
+engine/
+dist/
+out/
+build_tmp/
+__pycache__/
