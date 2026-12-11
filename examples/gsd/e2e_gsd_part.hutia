@@ -1,0 +1,327 @@
+{
+ "format": "hutia/2",
+ "units": "mm",
+ "params": [],
+ "mates": [],
+ "parts": [
+  {
+   "name": "부품.1",
+   "features": [
+    {
+     "id": "f1",
+     "type": "gsd_body",
+     "name": "곡면 입체 (붙이기.11)",
+     "params": {
+      "gsd": "s11"
+     },
+     "op": "union",
+     "suppressed": false
+    },
+    {
+     "id": "f2",
+     "type": "shell",
+     "name": "속 비우기.1",
+     "params": {
+      "t": 2.0,
+      "open": ">Z"
+     },
+     "op": "union",
+     "suppressed": false,
+     "tag": {
+      "key": "벽",
+      "aliases": [
+       "살두께",
+       "쉘",
+       "속 비우기"
+      ],
+      "dims": {
+       "t": "두께"
+      }
+     }
+    },
+    {
+     "id": "f3",
+     "type": "hole",
+     "name": "구멍.1",
+     "params": {
+      "d": 5.0,
+      "x": 0.0,
+      "y": 0.0
+     },
+     "op": "union",
+     "suppressed": false,
+     "tag": {
+      "key": "구멍",
+      "aliases": [
+       "축 구멍",
+       "관통 구멍"
+      ],
+      "dims": {
+       "d": "지름",
+       "x": "x 위치",
+       "y": "y 위치"
+      }
+     }
+    },
+    {
+     "id": "f4",
+     "type": "fillet",
+     "name": "필렛.1",
+     "params": {
+      "r": 0.5,
+      "sel": "all",
+      "edges": []
+     },
+     "op": "union",
+     "suppressed": false,
+     "tag": {
+      "key": "필렛",
+      "aliases": [
+       "라운드",
+       "모서리 둥글기",
+       "R"
+      ],
+      "dims": {
+       "r": "반지름"
+      }
+     }
+    }
+   ],
+   "placement": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rz": 0.0
+   },
+   "material": "스테인리스",
+   "color": null,
+   "hidden": false,
+   "plm": {
+    "pn": "HT-0001",
+    "rev": "A",
+    "volume_mm3": 21386.033,
+    "mass_g": 169.5912
+   },
+   "face_tags": {}
+  }
+ ],
+ "plm": {
+  "prefix": "HT",
+  "id": "9eb36f0e1a1b",
+  "pn": "HT-0000",
+  "rev": "A",
+  "users": {}
+ },
+ "plm_log": [
+  {
+   "t": "2026-12-11 02:27:55",
+   "by": "",
+   "kind": "치수",
+   "part": "부품.1",
+   "what": "부품.1/필렛.반지름",
+   "old": 1.0,
+   "new": 0.5
+  }
+ ],
+ "kin": {
+  "joints": []
+ },
+ "gsd": [
+  {
+   "id": "s1",
+   "op": "point",
+   "name": "점.1",
+   "inputs": [],
+   "params": {
+    "mode": "xyz",
+    "x": 40.0,
+    "y": 0.0,
+    "z": 0.0
+   }
+  },
+  {
+   "id": "s2",
+   "op": "point",
+   "name": "점.2",
+   "inputs": [],
+   "params": {
+    "mode": "xyz",
+    "x": 20.0,
+    "y": 30.0,
+    "z": 0.0
+   }
+  },
+  {
+   "id": "s3",
+   "op": "point",
+   "name": "점.3",
+   "inputs": [],
+   "params": {
+    "mode": "xyz",
+    "x": -20.0,
+    "y": 30.0,
+    "z": 0.0
+   }
+  },
+  {
+   "id": "s4",
+   "op": "point",
+   "name": "점.4",
+   "inputs": [],
+   "params": {
+    "mode": "xyz",
+    "x": -40.0,
+    "y": 0.0,
+    "z": 0.0
+   }
+  },
+  {
+   "id": "s5",
+   "op": "point",
+   "name": "점.5",
+   "inputs": [],
+   "params": {
+    "mode": "xyz",
+    "x": -20.0,
+    "y": -30.0,
+    "z": 0.0
+   }
+  },
+  {
+   "id": "s6",
+   "op": "point",
+   "name": "점.6",
+   "inputs": [],
+   "params": {
+    "mode": "xyz",
+    "x": 20.0,
+    "y": -30.0,
+    "z": 0.0
+   }
+  },
+  {
+   "id": "s7",
+   "op": "spline",
+   "name": "3D 스플라인.7",
+   "inputs": [
+    {
+     "src": "gsd",
+     "id": "s1",
+     "kind": "vertex",
+     "idx": 0
+    },
+    {
+     "src": "gsd",
+     "id": "s2",
+     "kind": "vertex",
+     "idx": 0
+    },
+    {
+     "src": "gsd",
+     "id": "s3",
+     "kind": "vertex",
+     "idx": 0
+    },
+    {
+     "src": "gsd",
+     "id": "s4",
+     "kind": "vertex",
+     "idx": 0
+    },
+    {
+     "src": "gsd",
+     "id": "s5",
+     "kind": "vertex",
+     "idx": 0
+    },
+    {
+     "src": "gsd",
+     "id": "s6",
+     "kind": "vertex",
+     "idx": 0
+    }
+   ],
+   "params": {
+    "closed": true
+   }
+  },
+  {
+   "id": "s8",
+   "op": "extrude",
+   "name": "돌출 곡면.8",
+   "inputs": [
+    {
+     "src": "gsd",
+     "id": "s7",
+     "kind": "edge",
+     "idx": 0
+    }
+   ],
+   "params": {
+    "dir": "Z",
+    "length": 30.0
+   }
+  },
+  {
+   "id": "s9",
+   "op": "fill",
+   "name": "채우기.9",
+   "inputs": [
+    {
+     "src": "gsd",
+     "id": "s8",
+     "kind": "edge",
+     "idx": 1
+    }
+   ],
+   "params": {
+    "cont": "G0"
+   }
+  },
+  {
+   "id": "s10",
+   "op": "fill",
+   "name": "채우기.10",
+   "inputs": [
+    {
+     "src": "gsd",
+     "id": "s8",
+     "kind": "edge",
+     "idx": 2
+    }
+   ],
+   "params": {
+    "cont": "G0"
+   }
+  },
+  {
+   "id": "s11",
+   "op": "join",
+   "name": "붙이기.11",
+   "inputs": [
+    {
+     "src": "gsd",
+     "id": "s8",
+     "kind": "face",
+     "idx": 0
+    },
+    {
+     "src": "gsd",
+     "id": "s10",
+     "kind": "face",
+     "idx": 0
+    },
+    {
+     "src": "gsd",
+     "id": "s9",
+     "kind": "face",
+     "idx": 0
+    }
+   ],
+   "params": {
+    "tol": 0.01,
+    "solid": true
+   }
+  }
+ ]
+}

@@ -1,0 +1,20 @@
+selftest_freestyle rc=0 합계 12/12 실패줄=0 오류줄=0 7s
+selftest_thickness rc=0 합계 9/9 실패줄=0 오류줄=0 117s
+uitest_freestyle rc=0  실패줄=0 오류줄=0 56s
+uitest_gsd_multisec rc=0 합계 24/24 실패줄=0 오류줄=0 88s
+uitest_gsd_e2e rc=0 합계 22/22 실패줄=0 오류줄=0 28s
+selftest_gsd rc=0  실패줄=0 오류줄=0 5s
+selftest_gsd_tools rc=0  실패줄=0 오류줄=0 8s
+selftest_gsd_sweep rc=0  실패줄=0 오류줄=0 8s
+selftest_gsd_wire rc=0  실패줄=0 오류줄=0 4s
+selftest_gsd_fillet rc=0  실패줄=0 오류줄=0 25s
+uitest_gsd rc=1  실패줄=1 오류줄=0 17s
+uitest_gsd_sweep rc=0  실패줄=0 오류줄=0 27s
+uitest_gsd_wire rc=0  실패줄=0 오류줄=0 117s
+uitest_gsd_tools rc=0  실패줄=0 오류줄=0 20s
+uitest_gsd_tools2 rc=0  실패줄=0 오류줄=0 21s
+uitest_asm_sub rc=0  실패줄=0 오류줄=0 15s
+uitest_asm_ui rc=0  실패줄=0 오류줄=0 53s
+uitest_pd_ui rc=0 25/25 ALL PASS 실패줄=0 오류줄=0 35s
+uitest_v06_surface rc=0 11/11 통과 실패줄=0 오류줄=0 54s
+끝

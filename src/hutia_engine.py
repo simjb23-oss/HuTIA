@@ -42,9 +42,10 @@ def add_boss(solid, x, y, dia, height, hole_dia=0.0):
     return out
 
 
-def add_rib(solid, x0, y0, x1, y1, thickness, height):
-    """리브: (x0,y0)~(x1,y1) 선을 따라 윗면에 얇은 벽을 세운다."""
-    zt = solid.val().BoundingBox().zmax
+def add_rib(solid, x0, y0, x1, y1, thickness, height, z0=None):
+    """리브: (x0,y0)~(x1,y1) 선을 따라 얇은 벽을 세운다. z0 를 안 주면 맨 윗면에서 위로,
+    주면 그 높이에서 위로(위가 열린 컵의 안쪽 바닥에서 세울 때: z0 = 바닥 두께)."""
+    zt = solid.val().BoundingBox().zmax if z0 is None else z0
     L = math.hypot(x1 - x0, y1 - y0)
     ang = math.degrees(math.atan2(y1 - y0, x1 - x0))
     rib = (cq.Workplane("XY").box(L, thickness, height + 0.01, centered=(True, True, False))
@@ -98,7 +99,7 @@ PRESETS = {  # 재질: (색, 금속성, 거칠기)
 
 
 def _to_polydata(solid, tol=0.05):
-    import vtk
+    import hutia_vtk as vtk
     verts, tris = solid.val().tessellate(tol, 0.2)
     pts = vtk.vtkPoints()
     for v in verts:
@@ -113,7 +114,7 @@ def _to_polydata(solid, tol=0.05):
 
 def render_png(solid, path, material="스테인리스", size=(1280, 960), azim=35, elev=25, bg=(0.93, 0.95, 0.98)):
     """그림자·반사 있는 PBR 렌더링을 PNG 로 저장."""
-    import vtk
+    import hutia_vtk as vtk
     col, metal, rough = PRESETS.get(material, PRESETS["스테인리스"])
     pd = _to_polydata(solid)
     mapper = vtk.vtkPolyDataMapper(); mapper.SetInputData(pd)

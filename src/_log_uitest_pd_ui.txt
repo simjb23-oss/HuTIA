@@ -1,0 +1,30 @@
+통과 부품 설계 탭에 단추 6개(+ 앱의 패턴 · 대칭 단추 3개를 값 창으로) ['포켓', '그루브', '두께 주기', '면 지우기', '변수 필렛', '나사산 구멍', '직선 패턴', '원형 패턴', '대칭']
+통과 상자 50×30×20 30000.0
+통과 포켓 값 넣으면 바로 미리 보기(부피 −1000) 미리 보기 — 부피 30,000.0 → 29,000.0 mm³ (-1,000.0)
+통과 잘못된 값은 빨간 글 · 확인 막힘 ⚠ 「abc」 은 숫자가 아닙니다
+통과 포켓 확인 → 트리에 「가운데 포켓」 
+통과 고른 면 가운데에 놓기 → Z=20 · 방향 −Z 
+통과 나사산 구멍 M4 확인 미리 보기 — 부피 29,000.0 → 28,914.8 mm³ (-85.2)
+통과 변수 필렛 미리 보기 미리 보기 — 부피 28,914.8 → 28,883.9 mm³ (-30.8)
+통과 변수 필렛 확인 
+통과 면 안 고르면 「면을 고르세요」 ⚠ 면을 고르세요
+통과 두께 주기 +2 (밑면) 28884→31883
+통과 면 지우기로 Ø6 구멍 메움(부피 되돌아옴) 31883.5 → 구멍 31261.4 → 메움 31883.5
+통과 그루브 링 홈 미리 보기 — 부피 31,883.5 → 31,732.7 mm³ (-150.8)
+통과 오른쪽 단추 메뉴 ['고치기…', '끄기(빼고 만들기)', '지우기', '이름 바꾸기…', '', '여기까지 보기', '여기 뒤에 넣기', '', '위로 옮기기', '아래로 옮기기', '', '파워카피로 만들기…']
+통과 고치기 창에 지금 값 
+통과 포켓 깊이 8 로 고침 → 다시 계산 31733→31133
+통과 여기까지 보기 → 포켓까지만 보임 28400 가운데 포켓   ◀ 여기까지 보기
+통과 되돌린 자리 바로 뒤에 넣기 
+통과 끝까지 보기 → 전부 다시 
+C:\hutia_run\hu-cad\src\uitest_pd_ui.py:144: DeprecationWarning: Function: 'QDragEnterEvent.QDragEnterEvent(const QPoint &pos, QFlags<Qt.DropAction> actions, const QMimeData *data, QFlags<Qt.MouseButton> buttons, QFlags<Qt.KeyboardModifier> modifiers)' is marked as deprecated, please check the documentation for more information.
+  for ev in (QDragEnterEvent(pos, Qt.MoveAction, mime, Qt.LeftButton, Qt.NoModifier), QDragMoveEvent(pos, Qt.MoveAction, mime, Qt.LeftButton, Qt.NoModifier),
+C:\hutia_run\hu-cad\src\uitest_pd_ui.py:144: DeprecationWarning: Function: 'QDragMoveEvent.QDragMoveEvent(const QPoint &pos, QFlags<Qt.DropAction> actions, const QMimeData *data, QFlags<Qt.MouseButton> buttons, QFlags<Qt.KeyboardModifier> modifiers, QEvent.Type type)' is marked as deprecated, please check the documentation for more information.
+  for ev in (QDragEnterEvent(pos, Qt.MoveAction, mime, Qt.LeftButton, Qt.NoModifier), QDragMoveEvent(pos, Qt.MoveAction, mime, Qt.LeftButton, Qt.NoModifier),
+통과 끌어 놓기로 나사산 구멍을 포켓 앞으로 ['돌출.1', '나사산 구멍.1', '가운데 포켓', '끼워 넣은 포켓', '변수 필렛.1', '두께 주기.1', '구멍.1', '면 지우기.1', '그루브.1']
+통과 스케치 포켓(끝까지) 미리 보기 — 부피 31,024.7 → 30,144.7 mm³ (-880.0)
+통과 스케치 앞으로 옮기기 거절 ⚠ 옮기지 못함 — 「포켓.3」 이 「스케치.1」 을 쓰므로 그보다 앞에 둘 수 없습니다
+통과 쓰이는 스케치 지우기 거절 
+통과 끄기 → 그 작업 빼고 만듦 
+통과 되돌리기 → 다시 켜짐 
+25/25 ALL PASS

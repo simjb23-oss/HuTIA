@@ -1,0 +1,1237 @@
+{
+ "format": "hutia/2",
+ "units": "mm",
+ "params": [
+  {
+   "name": "pitch",
+   "expr": "14",
+   "tag": "pitch"
+  },
+  {
+   "name": "screw_d",
+   "expr": "40",
+   "tag": "screw_d"
+  },
+  {
+   "name": "screw_h",
+   "expr": "70",
+   "tag": "screw_h"
+  },
+  {
+   "name": "gap",
+   "expr": "1.5",
+   "tag": "gap"
+  },
+  {
+   "name": "wall",
+   "expr": "2.5",
+   "tag": "wall"
+  },
+  {
+   "name": "strainer_d",
+   "expr": "screw_d + 2*gap + 2*wall",
+   "tag": "strainer_d"
+  },
+  {
+   "name": "drum_d",
+   "expr": "strainer_d + 30",
+   "tag": "drum_d"
+  },
+  {
+   "name": "drum_h",
+   "expr": "screw_h + 20",
+   "tag": "drum_h"
+  }
+ ],
+ "mates": [
+  {
+   "type": "coaxial",
+   "base": "드럼",
+   "move": "스트레이너",
+   "gap": 0.0
+  },
+  {
+   "type": "offset",
+   "base": "드럼",
+   "move": "스트레이너",
+   "gap": "=-(drum_h - wall)"
+  },
+  {
+   "type": "coaxial",
+   "base": "드럼",
+   "move": "스크류",
+   "gap": 0.0
+  },
+  {
+   "type": "offset",
+   "base": "드럼",
+   "move": "스크류",
+   "gap": "=-(drum_h - wall) + wall"
+  },
+  {
+   "type": "coaxial",
+   "base": "드럼",
+   "move": "뚜껑",
+   "gap": 0.0
+  },
+  {
+   "type": "stack",
+   "base": "드럼",
+   "move": "뚜껑",
+   "gap": 0.0
+  }
+ ],
+ "parts": [
+  {
+   "name": "드럼",
+   "features": [
+    {
+     "id": "f1",
+     "type": "sketch",
+     "name": "바닥 원",
+     "params": {
+      "plane": "XY",
+      "sk": {
+       "pts": [
+        [
+         0.0,
+         0.0
+        ]
+       ],
+       "lines": [],
+       "circles": [
+        [
+         0,
+         60.0
+        ]
+       ],
+       "arcs": [],
+       "splines": [],
+       "cons": [
+        [
+         "diameter",
+         0,
+         "=drum_d"
+        ]
+       ],
+       "fixed": [
+        0
+       ]
+      }
+     },
+     "op": "union",
+     "suppressed": false
+    },
+    {
+     "id": "f2",
+     "type": "pad",
+     "name": "몸통",
+     "params": {
+      "profile": "rect",
+      "w": 50.0,
+      "h": 30.0,
+      "d": 40.0,
+      "pts": [],
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0,
+      "depth": "=drum_h",
+      "draft": 0.0,
+      "sketch": "f1",
+      "mid": 0.0,
+      "reverse": 0.0
+     },
+     "op": "union",
+     "suppressed": false,
+     "tag": {
+      "key": "몸통",
+      "aliases": [
+       "드럼 몸통",
+       "외통",
+       "본체"
+      ],
+      "dims": {
+       "depth": "높이"
+      },
+      "user": true
+     }
+    },
+    {
+     "id": "f3",
+     "type": "shell",
+     "name": "벽",
+     "params": {
+      "t": "=wall",
+      "open": ">Z"
+     },
+     "op": "union",
+     "suppressed": false,
+     "tag": {
+      "key": "벽",
+      "aliases": [
+       "살두께",
+       "드럼 벽"
+      ],
+      "dims": {
+       "t": "두께"
+      },
+      "user": true
+     }
+    },
+    {
+     "id": "f4",
+     "type": "sketch",
+     "name": "리브 단면",
+     "params": {
+      "plane": "XY",
+      "sk": {
+       "pts": [
+        [
+         0.0,
+         -1.2
+        ],
+        [
+         6.0,
+         -1.2
+        ],
+        [
+         6.0,
+         1.2
+        ],
+        [
+         0.0,
+         1.2
+        ]
+       ],
+       "lines": [
+        [
+         0,
+         1
+        ],
+        [
+         1,
+         2
+        ],
+        [
+         2,
+         3
+        ],
+        [
+         3,
+         0
+        ]
+       ],
+       "circles": [],
+       "arcs": [],
+       "splines": [],
+       "cons": [
+        [
+         "x",
+         0,
+         "=drum_d/2 - wall - 6"
+        ],
+        [
+         "y",
+         0,
+         -1.2
+        ],
+        [
+         "horizontal",
+         0
+        ],
+        [
+         "vertical",
+         1
+        ],
+        [
+         "horizontal",
+         2
+        ],
+        [
+         "vertical",
+         3
+        ],
+        [
+         "length",
+         0,
+         6.5
+        ],
+        [
+         "length",
+         1,
+         2.4
+        ]
+       ],
+       "fixed": []
+      }
+     },
+     "op": "union",
+     "suppressed": false
+    },
+    {
+     "id": "f5",
+     "type": "pad",
+     "name": "리브",
+     "params": {
+      "profile": "rect",
+      "w": 50.0,
+      "h": 30.0,
+      "d": 40.0,
+      "pts": [],
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0,
+      "depth": "=drum_h - 15",
+      "draft": 0.0,
+      "sketch": "f4",
+      "mid": 0.0,
+      "reverse": 0.0
+     },
+     "op": "union",
+     "suppressed": false,
+     "tag": {
+      "key": "리브",
+      "aliases": [
+       "안쪽 리브",
+       "날개벽"
+      ],
+      "dims": {
+       "depth": "리브 높이"
+      },
+      "user": true
+     }
+    },
+    {
+     "id": "f6",
+     "type": "cpattern",
+     "name": "리브 배열",
+     "params": {
+      "feature": "f5",
+      "n": 8,
+      "angle": 360,
+      "axis": "Z",
+      "cx": 0.0,
+      "cy": 0.0
+     },
+     "op": "union",
+     "suppressed": false,
+     "tag": {
+      "key": "리브 배열",
+      "aliases": [
+       "리브",
+       "리브들"
+      ],
+      "dims": {
+       "n": "리브 개수"
+      },
+      "user": true
+     }
+    },
+    {
+     "id": "f7",
+     "type": "hole",
+     "name": "배수 구멍",
+     "params": {
+      "d": 4.0,
+      "x": "=strainer_d/2 + 6",
+      "y": 0.0
+     },
+     "op": "union",
+     "suppressed": false,
+     "tag": {
+      "key": "배수 구멍",
+      "aliases": [
+       "즙 구멍",
+       "바닥 구멍"
+      ],
+      "dims": {
+       "d": "구멍 지름"
+      },
+      "user": true
+     }
+    },
+    {
+     "id": "f8",
+     "type": "cpattern",
+     "name": "배수 구멍 배열",
+     "params": {
+      "feature": "f7",
+      "n": 12,
+      "angle": 360,
+      "axis": "Z",
+      "cx": 0.0,
+      "cy": 0.0
+     },
+     "op": "union",
+     "suppressed": false,
+     "tag": {
+      "key": "배수 구멍 배열",
+      "aliases": [
+       "구멍들",
+       "배수 구멍들"
+      ],
+      "dims": {
+       "n": "개수"
+      },
+      "user": true
+     }
+    },
+    {
+     "id": "f9",
+     "type": "hole",
+     "name": "축 구멍",
+     "params": {
+      "d": 12.0,
+      "x": 0.0,
+      "y": 0.0
+     },
+     "op": "union",
+     "suppressed": false,
+     "tag": {
+      "key": "축 구멍",
+      "aliases": [
+       "가운데 구멍",
+       "축구멍"
+      ],
+      "dims": {
+       "d": "구멍 지름"
+      },
+      "user": true
+     }
+    }
+   ],
+   "placement": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rz": 0.0
+   },
+   "material": "스테인리스",
+   "color": null,
+   "hidden": false
+  },
+  {
+   "name": "스트레이너",
+   "features": [
+    {
+     "id": "f1",
+     "type": "sketch",
+     "name": "벽 고리",
+     "params": {
+      "plane": "XY",
+      "sk": {
+       "pts": [
+        [
+         0.0,
+         0.0
+        ],
+        [
+         0.0,
+         0.0
+        ]
+       ],
+       "lines": [],
+       "circles": [
+        [
+         0,
+         25.0
+        ],
+        [
+         1,
+         22.0
+        ]
+       ],
+       "arcs": [],
+       "splines": [],
+       "cons": [
+        [
+         "concentric",
+         0,
+         1
+        ],
+        [
+         "diameter",
+         0,
+         "=strainer_d"
+        ],
+        [
+         "diameter",
+         1,
+         "=strainer_d - 2*wall"
+        ]
+       ],
+       "fixed": [
+        0
+       ]
+      }
+     },
+     "op": "union",
+     "suppressed": false
+    },
+    {
+     "id": "f2",
+     "type": "pad",
+     "name": "몸통",
+     "params": {
+      "profile": "rect",
+      "w": 50.0,
+      "h": 30.0,
+      "d": 40.0,
+      "pts": [],
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0,
+      "depth": "=screw_h",
+      "draft": 0.0,
+      "sketch": "f1",
+      "mid": 0.0,
+      "reverse": 0.0
+     },
+     "op": "union",
+     "suppressed": false,
+     "tag": {
+      "key": "몸통",
+      "aliases": [
+       "거름망",
+       "망",
+       "본체"
+      ],
+      "dims": {
+       "depth": "높이"
+      },
+      "user": true
+     }
+    },
+    {
+     "id": "f3",
+     "type": "sketch",
+     "name": "바닥",
+     "params": {
+      "plane": "XY",
+      "sk": {
+       "pts": [
+        [
+         0.0,
+         0.0
+        ]
+       ],
+       "lines": [],
+       "circles": [
+        [
+         0,
+         25.0
+        ]
+       ],
+       "arcs": [],
+       "splines": [],
+       "cons": [
+        [
+         "diameter",
+         0,
+         "=strainer_d"
+        ]
+       ],
+       "fixed": [
+        0
+       ]
+      }
+     },
+     "op": "union",
+     "suppressed": false
+    },
+    {
+     "id": "f4",
+     "type": "pad",
+     "name": "바닥",
+     "params": {
+      "profile": "rect",
+      "w": 50.0,
+      "h": 30.0,
+      "d": 40.0,
+      "pts": [],
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0,
+      "depth": "=wall",
+      "draft": 0.0,
+      "sketch": "f3",
+      "mid": 0.0,
+      "reverse": 0.0
+     },
+     "op": "union",
+     "suppressed": false,
+     "tag": {
+      "key": "바닥",
+      "aliases": [
+       "바닥판"
+      ],
+      "dims": {
+       "depth": "두께"
+      },
+      "user": true
+     }
+    },
+    {
+     "id": "f5",
+     "type": "sketch",
+     "name": "거름 구멍",
+     "params": {
+      "plane": "YZ",
+      "sk": {
+       "pts": [
+        [
+         0.0,
+         12.0
+        ]
+       ],
+       "lines": [],
+       "circles": [
+        [
+         0,
+         1.0
+        ]
+       ],
+       "arcs": [],
+       "splines": [],
+       "cons": [
+        [
+         "x",
+         0,
+         0
+        ],
+        [
+         "y",
+         0,
+         12
+        ],
+        [
+         "diameter",
+         0,
+         2.0
+        ]
+       ],
+       "fixed": []
+      }
+     },
+     "op": "union",
+     "suppressed": false
+    },
+    {
+     "id": "f6",
+     "type": "pad",
+     "name": "거름 구멍",
+     "params": {
+      "profile": "rect",
+      "w": 50.0,
+      "h": 30.0,
+      "d": 40.0,
+      "pts": [],
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0,
+      "depth": "=strainer_d + 10",
+      "draft": 0.0,
+      "sketch": "f5",
+      "mid": 1.0,
+      "reverse": 0.0
+     },
+     "op": "cut",
+     "suppressed": false,
+     "tag": {
+      "key": "거름 구멍",
+      "aliases": [
+       "망 구멍",
+       "거름망 구멍"
+      ],
+      "dims": {},
+      "user": true
+     }
+    },
+    {
+     "id": "f7",
+     "type": "cpattern",
+     "name": "거름 구멍 둘레",
+     "params": {
+      "feature": "f6",
+      "n": 12,
+      "angle": 180,
+      "axis": "Z",
+      "cx": 0.0,
+      "cy": 0.0
+     },
+     "op": "union",
+     "suppressed": false,
+     "tag": {
+      "key": "거름 구멍 둘레",
+      "aliases": [
+       "둘레 구멍"
+      ],
+      "dims": {
+       "n": "둘레 개수"
+      },
+      "user": true
+     }
+    },
+    {
+     "id": "f8",
+     "type": "lpattern",
+     "name": "거름 구멍 단",
+     "params": {
+      "feature": "f7",
+      "n": 5,
+      "dx": 0,
+      "dy": 0,
+      "dz": 10
+     },
+     "op": "union",
+     "suppressed": false,
+     "tag": {
+      "key": "거름 구멍 단",
+      "aliases": [
+       "구멍 단",
+       "단"
+      ],
+      "dims": {
+       "n": "단 수",
+       "dz": "단 간격"
+      },
+      "user": true
+     }
+    }
+   ],
+   "placement": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rz": 0.0
+   },
+   "material": "스테인리스",
+   "color": null,
+   "hidden": false
+  },
+  {
+   "name": "스크류",
+   "features": [
+    {
+     "id": "f1",
+     "type": "sketch",
+     "name": "축 단면",
+     "params": {
+      "plane": "XZ",
+      "sk": {
+       "pts": [
+        [
+         0.0,
+         0.0
+        ],
+        [
+         14.0,
+         0.0
+        ],
+        [
+         14.0,
+         4.0
+        ],
+        [
+         9.0,
+         8.0
+        ],
+        [
+         9.0,
+         70.0
+        ],
+        [
+         0.0,
+         70.0
+        ]
+       ],
+       "lines": [
+        [
+         0,
+         1
+        ],
+        [
+         1,
+         2
+        ],
+        [
+         2,
+         3
+        ],
+        [
+         3,
+         4
+        ],
+        [
+         4,
+         5
+        ],
+        [
+         5,
+         0
+        ]
+       ],
+       "circles": [],
+       "arcs": [],
+       "splines": [],
+       "cons": [
+        [
+         "y",
+         4,
+         "=screw_h"
+        ],
+        [
+         "y",
+         5,
+         "=screw_h"
+        ]
+       ],
+       "fixed": []
+      }
+     },
+     "op": "union",
+     "suppressed": false
+    },
+    {
+     "id": "f2",
+     "type": "revolve",
+     "name": "축",
+     "params": {
+      "pts": [
+       [
+        0,
+        0
+       ],
+       [
+        20,
+        0
+       ],
+       [
+        20,
+        40
+       ],
+       [
+        0,
+        40
+       ]
+      ],
+      "angle": 360,
+      "z": 0.0,
+      "sketch": "f1",
+      "axis": "V"
+     },
+     "op": "union",
+     "suppressed": false,
+     "tag": {
+      "key": "축",
+      "aliases": [
+       "스크류 축",
+       "심",
+       "샤프트"
+      ],
+      "dims": {},
+      "user": true
+     }
+    },
+    {
+     "id": "f3",
+     "type": "sketch",
+     "name": "날 단면",
+     "params": {
+      "plane": "XZ",
+      "sk": {
+       "pts": [
+        [
+         8.8,
+         -2.6
+        ],
+        [
+         20.0,
+         -1.2
+        ],
+        [
+         20.0,
+         1.2
+        ],
+        [
+         8.8,
+         2.6
+        ]
+       ],
+       "lines": [
+        [
+         0,
+         1
+        ],
+        [
+         1,
+         2
+        ],
+        [
+         2,
+         3
+        ],
+        [
+         3,
+         0
+        ]
+       ],
+       "circles": [],
+       "arcs": [],
+       "splines": [],
+       "cons": [
+        [
+         "x",
+         1,
+         "=screw_d/2"
+        ],
+        [
+         "x",
+         2,
+         "=screw_d/2"
+        ]
+       ],
+       "fixed": []
+      }
+     },
+     "op": "union",
+     "suppressed": false
+    },
+    {
+     "id": "f4",
+     "type": "sweep",
+     "name": "스크류 날",
+     "params": {
+      "profile": "f3",
+      "path": "",
+      "helix": 1.0,
+      "pitch": "=pitch",
+      "height": "=screw_h - 22",
+      "radius": 8.8,
+      "z": 10.0,
+      "frenet": 1.0
+     },
+     "op": "union",
+     "suppressed": false,
+     "tag": {
+      "key": "스크류 날",
+      "aliases": [
+       "날",
+       "나선 날",
+       "날개",
+       "나선"
+      ],
+      "dims": {
+       "pitch": "피치",
+       "height": "높이"
+      },
+      "user": true
+     }
+    },
+    {
+     "id": "f5",
+     "type": "fillet",
+     "name": "윗 모서리 필렛",
+     "params": {
+      "r": 0.6,
+      "sel": ">Z",
+      "edges": []
+     },
+     "op": "union",
+     "suppressed": false,
+     "tag": {
+      "key": "필렛",
+      "aliases": [
+       "라운드",
+       "모서리 둥글기"
+      ],
+      "dims": {
+       "r": "반지름"
+      },
+      "user": true
+     }
+    },
+    {
+     "id": "f6",
+     "type": "chamfer",
+     "name": "아래 모따기",
+     "params": {
+      "d": 0.8,
+      "edges": [],
+      "sel": "<Z"
+     },
+     "op": "union",
+     "suppressed": false,
+     "tag": {
+      "key": "모따기",
+      "aliases": [
+       "C면",
+       "챔퍼"
+      ],
+      "dims": {
+       "d": "크기"
+      },
+      "user": true
+     }
+    }
+   ],
+   "placement": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rz": 0.0
+   },
+   "material": "스테인리스",
+   "color": null,
+   "hidden": false
+  },
+  {
+   "name": "뚜껑",
+   "features": [
+    {
+     "id": "f1",
+     "type": "sketch",
+     "name": "뚜껑 단면",
+     "params": {
+      "plane": "XZ",
+      "sk": {
+       "pts": [
+        [
+         0.0,
+         0.0
+        ],
+        [
+         50.0,
+         0.0
+        ],
+        [
+         50.0,
+         12.0
+        ],
+        [
+         36.0,
+         22.0
+        ],
+        [
+         0.0,
+         22.0
+        ]
+       ],
+       "lines": [
+        [
+         0,
+         1
+        ],
+        [
+         1,
+         2
+        ],
+        [
+         2,
+         3
+        ],
+        [
+         3,
+         4
+        ],
+        [
+         4,
+         0
+        ]
+       ],
+       "circles": [],
+       "arcs": [],
+       "splines": [],
+       "cons": [
+        [
+         "x",
+         1,
+         "=drum_d/2 + 2"
+        ],
+        [
+         "x",
+         2,
+         "=drum_d/2 + 2"
+        ]
+       ],
+       "fixed": []
+      }
+     },
+     "op": "union",
+     "suppressed": false
+    },
+    {
+     "id": "f2",
+     "type": "revolve",
+     "name": "몸통",
+     "params": {
+      "pts": [
+       [
+        0,
+        0
+       ],
+       [
+        20,
+        0
+       ],
+       [
+        20,
+        40
+       ],
+       [
+        0,
+        40
+       ]
+      ],
+      "angle": 360,
+      "z": 0.0,
+      "sketch": "f1",
+      "axis": "V"
+     },
+     "op": "union",
+     "suppressed": false,
+     "tag": {
+      "key": "몸통",
+      "aliases": [
+       "뚜껑 몸통",
+       "돔",
+       "커버"
+      ],
+      "dims": {},
+      "user": true
+     }
+    },
+    {
+     "id": "f3",
+     "type": "shell",
+     "name": "벽",
+     "params": {
+      "t": "=wall",
+      "open": "<Z"
+     },
+     "op": "union",
+     "suppressed": false,
+     "tag": {
+      "key": "벽",
+      "aliases": [
+       "살두께",
+       "뚜껑 벽"
+      ],
+      "dims": {
+       "t": "두께"
+      },
+      "user": true
+     }
+    },
+    {
+     "id": "f4",
+     "type": "sketch",
+     "name": "투입구(윗면 위)",
+     "params": {
+      "plane": {
+       "face": {
+        "type": "PLANE",
+        "c": [
+         0.0,
+         -5.15362786739579e-16,
+         22.0
+        ],
+        "rel": [
+         0.5,
+         0.5,
+         1.0
+        ],
+        "n": [
+         0.0,
+         0.0,
+         1.0
+        ],
+        "ext": "max"
+       }
+      },
+      "sk": {
+       "pts": [
+        [
+         15.0,
+         0.0
+        ]
+       ],
+       "lines": [],
+       "circles": [
+        [
+         0,
+         8.0
+        ]
+       ],
+       "arcs": [],
+       "splines": [],
+       "cons": [
+        [
+         "x",
+         0,
+         15
+        ],
+        [
+         "y",
+         0,
+         0
+        ],
+        [
+         "diameter",
+         0,
+         22
+        ]
+       ],
+       "fixed": []
+      }
+     },
+     "op": "union",
+     "suppressed": false
+    },
+    {
+     "id": "f5",
+     "type": "pad",
+     "name": "투입구",
+     "params": {
+      "profile": "rect",
+      "w": 50.0,
+      "h": 30.0,
+      "d": 40.0,
+      "pts": [],
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0,
+      "depth": 30,
+      "draft": 0.0,
+      "sketch": "f4",
+      "mid": 0.0,
+      "reverse": 1.0
+     },
+     "op": "cut",
+     "suppressed": false,
+     "tag": {
+      "key": "투입구",
+      "aliases": [
+       "투입 구멍",
+       "입구",
+       "재료 넣는 곳"
+      ],
+      "dims": {
+       "depth": "깊이"
+      },
+      "user": true
+     }
+    }
+   ],
+   "placement": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rz": 0.0
+   },
+   "material": "스테인리스",
+   "color": null,
+   "hidden": false
+  }
+ ]
+}

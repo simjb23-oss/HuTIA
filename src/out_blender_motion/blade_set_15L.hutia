@@ -1,0 +1,1617 @@
+{
+ "format": "hutia/2",
+ "units": "mm",
+ "params": [
+  {
+   "name": "blade_n",
+   "expr": "6",
+   "label": "날 수",
+   "unit": "개",
+   "min": 2,
+   "max": 8,
+   "tag": "blade_n"
+  },
+  {
+   "name": "blade_r",
+   "expr": "40",
+   "label": "날 끝 반지름",
+   "unit": "mm",
+   "min": 25.0,
+   "max": 70.0,
+   "tag": "blade_r"
+  },
+  {
+   "name": "blade_w",
+   "expr": "10",
+   "label": "날 폭",
+   "unit": "mm",
+   "min": 6.0,
+   "max": 16.0,
+   "tag": "blade_w"
+  },
+  {
+   "name": "blade_t",
+   "expr": "1.5",
+   "label": "날 두께",
+   "unit": "mm",
+   "min": 0.8,
+   "max": 3.0,
+   "tag": "blade_t"
+  },
+  {
+   "name": "bend_up",
+   "expr": "20",
+   "label": "위 날 꺾임 각",
+   "unit": "°",
+   "min": 0.0,
+   "max": 45.0,
+   "tag": "bend_up"
+  },
+  {
+   "name": "bend_down",
+   "expr": "15",
+   "label": "아래 날 꺾임 각",
+   "unit": "°",
+   "min": 0.0,
+   "max": 45.0,
+   "tag": "bend_down"
+  },
+  {
+   "name": "hub_d",
+   "expr": "22",
+   "label": "가운데 판 지름",
+   "unit": "mm",
+   "min": 14.0,
+   "max": 40.0,
+   "tag": "hub_d"
+  },
+  {
+   "name": "shaft_d",
+   "expr": "8",
+   "label": "축 지름",
+   "unit": "mm",
+   "min": 6.0,
+   "max": 12.0,
+   "tag": "shaft_d"
+  },
+  {
+   "name": "brg_od",
+   "expr": "22",
+   "label": "베어링 바깥 지름",
+   "unit": "mm",
+   "min": 14.0,
+   "max": 32.0,
+   "tag": "brg_od"
+  },
+  {
+   "name": "brg_w",
+   "expr": "7",
+   "label": "베어링 폭",
+   "unit": "mm",
+   "min": 4.0,
+   "max": 10.0,
+   "tag": "brg_w"
+  },
+  {
+   "name": "house_d",
+   "expr": "44",
+   "label": "하우징 지름",
+   "unit": "mm",
+   "min": 30.0,
+   "max": 70.0,
+   "tag": "house_d"
+  },
+  {
+   "name": "house_h",
+   "expr": "30",
+   "label": "하우징 높이",
+   "unit": "mm",
+   "min": 20.0,
+   "max": 50.0,
+   "tag": "house_h"
+  },
+  {
+   "name": "oring_cs",
+   "expr": "2.4",
+   "label": "O-링 굵기",
+   "unit": "mm",
+   "min": 1.5,
+   "max": 3.5,
+   "tag": "oring_cs"
+  },
+  {
+   "name": "coup_d",
+   "expr": "30",
+   "label": "커플링 지름",
+   "unit": "mm",
+   "min": 20.0,
+   "max": 45.0,
+   "tag": "coup_d"
+  },
+  {
+   "name": "coup_h",
+   "expr": "10",
+   "label": "커플링 높이",
+   "unit": "mm",
+   "min": 6.0,
+   "max": 16.0,
+   "tag": "coup_h"
+  },
+  {
+   "name": "coup_teeth",
+   "expr": "6",
+   "label": "커플링 이 수",
+   "unit": "개",
+   "min": 4,
+   "max": 12,
+   "tag": "coup_teeth"
+  },
+  {
+   "name": "bend_at",
+   "expr": "8",
+   "label": "굽힘 위치(반지름)",
+   "unit": "mm",
+   "min": 5.0,
+   "max": 40.0,
+   "tag": "bend_at"
+  },
+  {
+   "name": "blade_flat",
+   "expr": "1",
+   "label": "평날 섞기(3으로 나뉘는 날 수일 때 1)",
+   "unit": "mm",
+   "min": 0,
+   "max": 1,
+   "tag": "blade_flat"
+  },
+  {
+   "name": "house_rise",
+   "expr": "6",
+   "label": "하우징 솟음(용기 바닥 위)",
+   "unit": "mm",
+   "min": 0.0,
+   "max": 20.0,
+   "tag": "house_rise"
+  },
+  {
+   "name": "blade_z",
+   "expr": "house_h + 2 + house_d / 2 * tan(radians(bend_down))",
+   "label": "칼날 높이(하우징 바닥에서)",
+   "unit": "mm",
+   "tag": "blade_z"
+  },
+  {
+   "name": "blade_tip_d",
+   "expr": "2 * blade_r",
+   "label": "칼날 끝 지름",
+   "unit": "mm",
+   "tag": "blade_tip_d"
+  },
+  {
+   "name": "cap",
+   "expr": "1.5",
+   "label": "용량",
+   "unit": "L",
+   "min": 0.3,
+   "max": 2.5,
+   "tag": "cap"
+  },
+  {
+   "name": "wall",
+   "expr": "3",
+   "label": "벽 두께",
+   "unit": "mm",
+   "min": 2.0,
+   "max": 5.0,
+   "tag": "wall"
+  },
+  {
+   "name": "rib_n",
+   "expr": "4",
+   "label": "리브 개수",
+   "unit": "개",
+   "min": 0,
+   "max": 8,
+   "tag": "rib_n"
+  },
+  {
+   "name": "spout_l",
+   "expr": "14",
+   "label": "주둥이 길이",
+   "unit": "mm",
+   "min": 0.0,
+   "max": 30.0,
+   "tag": "spout_l"
+  },
+  {
+   "name": "handle_w",
+   "expr": "38",
+   "label": "손잡이 폭(벽 밖으로)",
+   "unit": "mm",
+   "min": 25.0,
+   "max": 60.0,
+   "tag": "handle_w"
+  },
+  {
+   "name": "blade_d",
+   "expr": "56",
+   "label": "칼날 구멍 지름",
+   "unit": "mm",
+   "min": 30.0,
+   "max": 90.0,
+   "tag": "blade_d"
+  },
+  {
+   "name": "cap_d",
+   "expr": "50",
+   "label": "계량 캡 구멍 지름",
+   "unit": "mm",
+   "min": 30.0,
+   "max": 70.0,
+   "tag": "cap_d"
+  },
+  {
+   "name": "cap_ml",
+   "expr": "60",
+   "label": "계량 캡 용량",
+   "unit": "mL",
+   "min": 20.0,
+   "max": 120.0,
+   "tag": "cap_ml"
+  },
+  {
+   "name": "bot_a",
+   "expr": "45*(cap/1.5)**(1/3)",
+   "label": "바닥 반폭",
+   "unit": "mm",
+   "tag": "bot_a"
+  },
+  {
+   "name": "top_a",
+   "expr": "62*(cap/1.5)**(1/3)",
+   "label": "윗 반폭",
+   "unit": "mm",
+   "tag": "top_a"
+  },
+  {
+   "name": "n_bot",
+   "expr": "3.5",
+   "label": "바닥 사각 정도",
+   "unit": "mm",
+   "tag": "n_bot"
+  },
+  {
+   "name": "n_top",
+   "expr": "2.3",
+   "label": "위 사각 정도",
+   "unit": "mm",
+   "tag": "n_top"
+  },
+  {
+   "name": "floor_t",
+   "expr": "4",
+   "label": "바닥 두께",
+   "unit": "mm",
+   "tag": "floor_t"
+  },
+  {
+   "name": "fill",
+   "expr": "0.85",
+   "label": "최대 눈금 높이 비",
+   "unit": "mm",
+   "tag": "fill"
+  },
+  {
+   "name": "jar_hh",
+   "expr": "jar_h(cap, bot_a, top_a, n_bot, n_top, wall, floor_t, fill)",
+   "label": "몸통 높이(용량에서)",
+   "unit": "mm",
+   "tag": "jar_hh"
+  }
+ ],
+ "mates": [],
+ "parts": [
+  {
+   "name": "아래 커플링",
+   "features": [
+    {
+     "id": "f1",
+     "type": "pad",
+     "name": "커플링 몸통",
+     "params": {
+      "profile": "circle",
+      "w": 50.0,
+      "h": 30.0,
+      "d": "=coup_d",
+      "pts": [],
+      "x": 0.0,
+      "y": 0.0,
+      "z": "=-(coup_h + 1)",
+      "depth": "=coup_h",
+      "draft": 0.0,
+      "sketch": "",
+      "mid": 0.0,
+      "reverse": 0.0
+     },
+     "op": "union",
+     "suppressed": false,
+     "tag": {
+      "key": "커플링",
+      "aliases": [
+       "커플러",
+       "구동 커플링"
+      ],
+      "dims": {
+       "d": "지름"
+      },
+      "user": true
+     }
+    },
+    {
+     "id": "f2",
+     "type": "pad",
+     "name": "커플링 이",
+     "params": {
+      "profile": "poly",
+      "w": 50.0,
+      "h": 30.0,
+      "d": 40.0,
+      "pts": [
+       [
+        "=coup_d * 0.18",
+        -1.5
+       ],
+       [
+        "=coup_d / 2",
+        -1.5
+       ],
+       [
+        "=coup_d / 2",
+        1.5
+       ],
+       [
+        "=coup_d * 0.18",
+        1.5
+       ]
+      ],
+      "x": 0.0,
+      "y": 0.0,
+      "z": "=-(coup_h + 1) - coup_h * 0.5",
+      "depth": "=coup_h * 0.5",
+      "draft": 0.0,
+      "sketch": "",
+      "mid": 0.0,
+      "reverse": 0.0
+     },
+     "op": "union",
+     "suppressed": false,
+     "tag": {
+      "key": "커플링 이",
+      "aliases": [
+       "이",
+       "톱니"
+      ],
+      "dims": {
+       "depth": "이 높이"
+      },
+      "user": true
+     }
+    },
+    {
+     "id": "f3",
+     "type": "cpattern",
+     "name": "이 배열",
+     "params": {
+      "feature": "f2",
+      "n": "=coup_teeth",
+      "angle": 360.0,
+      "axis": "Z",
+      "cx": 0.0,
+      "cy": 0.0
+     },
+     "op": "union",
+     "suppressed": false,
+     "tag": {
+      "key": "이 배열",
+      "aliases": [
+       "이 수"
+      ],
+      "dims": {
+       "n": "이 수"
+      },
+      "user": true
+     }
+    },
+    {
+     "id": "f4",
+     "type": "hole",
+     "name": "축 구멍",
+     "params": {
+      "d": "=shaft_d * 0.75 + 0.02",
+      "x": 0.0,
+      "y": 0.0
+     },
+     "op": "union",
+     "suppressed": false,
+     "tag": {
+      "key": "커플링 축 구멍",
+      "aliases": [],
+      "dims": {
+       "d": "구멍 지름"
+      },
+      "user": true
+     }
+    }
+   ],
+   "placement": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rz": 0.0
+   },
+   "material": "POM",
+   "color": null,
+   "hidden": false
+  },
+  {
+   "name": "칼날 축",
+   "features": [
+    {
+     "id": "f1",
+     "type": "revolve",
+     "name": "축",
+     "params": {
+      "pts": [
+       [
+        0,
+        "=-(coup_h + 1)"
+       ],
+       [
+        "=shaft_d * 0.375",
+        "=-(coup_h + 1)"
+       ],
+       [
+        "=shaft_d * 0.375",
+        0
+       ],
+       [
+        "=shaft_d / 2",
+        0
+       ],
+       [
+        "=shaft_d / 2",
+        "=house_h + 1"
+       ],
+       [
+        "=shaft_d * 0.375",
+        "=house_h + 1"
+       ],
+       [
+        "=shaft_d * 0.375",
+        "=blade_z + blade_t + 4"
+       ],
+       [
+        0,
+        "=blade_z + blade_t + 4"
+       ]
+      ],
+      "angle": 360.0,
+      "z": 0.0,
+      "sketch": "",
+      "axis": "V"
+     },
+     "op": "union",
+     "suppressed": false,
+     "tag": {
+      "key": "축",
+      "aliases": [
+       "칼날 축",
+       "샤프트"
+      ],
+      "dims": {},
+      "user": true
+     }
+    }
+   ],
+   "placement": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rz": 0.0
+   },
+   "material": "스테인리스",
+   "color": null,
+   "hidden": false
+  },
+  {
+   "name": "베어링 아래",
+   "features": [
+    {
+     "id": "f1",
+     "type": "revolve",
+     "name": "베어링",
+     "params": {
+      "pts": [
+       [
+        "=shaft_d / 2 + 0.01",
+        "=0"
+       ],
+       [
+        "=brg_od / 2 - 0.01",
+        "=0"
+       ],
+       [
+        "=brg_od / 2 - 0.01",
+        "=0 + brg_w"
+       ],
+       [
+        "=shaft_d / 2 + 0.01",
+        "=0 + brg_w"
+       ]
+      ],
+      "angle": 360.0,
+      "z": 0.0,
+      "sketch": "",
+      "axis": "V"
+     },
+     "op": "union",
+     "suppressed": false,
+     "tag": {
+      "key": "베어링",
+      "aliases": [
+       "볼베어링"
+      ],
+      "dims": {},
+      "user": true
+     }
+    }
+   ],
+   "placement": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rz": 0.0
+   },
+   "material": "스테인리스",
+   "color": null,
+   "hidden": false
+  },
+  {
+   "name": "베어링 위",
+   "features": [
+    {
+     "id": "f1",
+     "type": "revolve",
+     "name": "베어링",
+     "params": {
+      "pts": [
+       [
+        "=shaft_d / 2 + 0.01",
+        "=house_h - brg_w"
+       ],
+       [
+        "=brg_od / 2 - 0.01",
+        "=house_h - brg_w"
+       ],
+       [
+        "=brg_od / 2 - 0.01",
+        "=house_h - brg_w + brg_w"
+       ],
+       [
+        "=shaft_d / 2 + 0.01",
+        "=house_h - brg_w + brg_w"
+       ]
+      ],
+      "angle": 360.0,
+      "z": 0.0,
+      "sketch": "",
+      "axis": "V"
+     },
+     "op": "union",
+     "suppressed": false,
+     "tag": {
+      "key": "베어링",
+      "aliases": [
+       "볼베어링"
+      ],
+      "dims": {},
+      "user": true
+     }
+    }
+   ],
+   "placement": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rz": 0.0
+   },
+   "material": "스테인리스",
+   "color": null,
+   "hidden": false
+  },
+  {
+   "name": "베어링 하우징",
+   "features": [
+    {
+     "id": "f1",
+     "type": "revolve",
+     "name": "하우징 몸통",
+     "params": {
+      "pts": [
+       [
+        "=brg_od / 2",
+        0
+       ],
+       [
+        "=house_d / 2",
+        0
+       ],
+       [
+        "=house_d / 2",
+        "=house_h * 0.55"
+       ],
+       [
+        "=house_d / 2 - oring_cs * 0.8",
+        "=house_h * 0.55"
+       ],
+       [
+        "=house_d / 2 - oring_cs * 0.8",
+        "=house_h * 0.55 + oring_cs * 1.4"
+       ],
+       [
+        "=house_d / 2",
+        "=house_h * 0.55 + oring_cs * 1.4"
+       ],
+       [
+        "=house_d / 2",
+        "=house_h"
+       ],
+       [
+        "=brg_od / 2",
+        "=house_h"
+       ],
+       [
+        "=brg_od / 2",
+        "=house_h - brg_w"
+       ],
+       [
+        "=shaft_d / 2 + 0.5",
+        "=house_h - brg_w"
+       ],
+       [
+        "=shaft_d / 2 + 0.5",
+        "=brg_w"
+       ],
+       [
+        "=brg_od / 2",
+        "=brg_w"
+       ]
+      ],
+      "angle": 360.0,
+      "z": 0.0,
+      "sketch": "",
+      "axis": "V"
+     },
+     "op": "union",
+     "suppressed": false,
+     "tag": {
+      "key": "하우징",
+      "aliases": [
+       "베어링 하우징",
+       "축 통"
+      ],
+      "dims": {},
+      "user": true
+     }
+    }
+   ],
+   "placement": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rz": 0.0
+   },
+   "material": "알루미늄",
+   "color": null,
+   "hidden": false
+  },
+  {
+   "name": "O-링",
+   "features": [
+    {
+     "id": "f1",
+     "type": "revolve",
+     "name": "O-링",
+     "params": {
+      "pts": [
+       [
+        "=house_d / 2 - oring_cs * 0.8 + oring_cs / 2 + oring_cs / 2 * 1.000000",
+        "=house_h * 0.55 + oring_cs * 0.7 + oring_cs / 2 * 0.000000"
+       ],
+       [
+        "=house_d / 2 - oring_cs * 0.8 + oring_cs / 2 + oring_cs / 2 * 0.923880",
+        "=house_h * 0.55 + oring_cs * 0.7 + oring_cs / 2 * 0.382683"
+       ],
+       [
+        "=house_d / 2 - oring_cs * 0.8 + oring_cs / 2 + oring_cs / 2 * 0.707107",
+        "=house_h * 0.55 + oring_cs * 0.7 + oring_cs / 2 * 0.707107"
+       ],
+       [
+        "=house_d / 2 - oring_cs * 0.8 + oring_cs / 2 + oring_cs / 2 * 0.382683",
+        "=house_h * 0.55 + oring_cs * 0.7 + oring_cs / 2 * 0.923880"
+       ],
+       [
+        "=house_d / 2 - oring_cs * 0.8 + oring_cs / 2 + oring_cs / 2 * 0.000000",
+        "=house_h * 0.55 + oring_cs * 0.7 + oring_cs / 2 * 1.000000"
+       ],
+       [
+        "=house_d / 2 - oring_cs * 0.8 + oring_cs / 2 + oring_cs / 2 * -0.382683",
+        "=house_h * 0.55 + oring_cs * 0.7 + oring_cs / 2 * 0.923880"
+       ],
+       [
+        "=house_d / 2 - oring_cs * 0.8 + oring_cs / 2 + oring_cs / 2 * -0.707107",
+        "=house_h * 0.55 + oring_cs * 0.7 + oring_cs / 2 * 0.707107"
+       ],
+       [
+        "=house_d / 2 - oring_cs * 0.8 + oring_cs / 2 + oring_cs / 2 * -0.923880",
+        "=house_h * 0.55 + oring_cs * 0.7 + oring_cs / 2 * 0.382683"
+       ],
+       [
+        "=house_d / 2 - oring_cs * 0.8 + oring_cs / 2 + oring_cs / 2 * -1.000000",
+        "=house_h * 0.55 + oring_cs * 0.7 + oring_cs / 2 * 0.000000"
+       ],
+       [
+        "=house_d / 2 - oring_cs * 0.8 + oring_cs / 2 + oring_cs / 2 * -0.923880",
+        "=house_h * 0.55 + oring_cs * 0.7 + oring_cs / 2 * -0.382683"
+       ],
+       [
+        "=house_d / 2 - oring_cs * 0.8 + oring_cs / 2 + oring_cs / 2 * -0.707107",
+        "=house_h * 0.55 + oring_cs * 0.7 + oring_cs / 2 * -0.707107"
+       ],
+       [
+        "=house_d / 2 - oring_cs * 0.8 + oring_cs / 2 + oring_cs / 2 * -0.382683",
+        "=house_h * 0.55 + oring_cs * 0.7 + oring_cs / 2 * -0.923880"
+       ],
+       [
+        "=house_d / 2 - oring_cs * 0.8 + oring_cs / 2 + oring_cs / 2 * -0.000000",
+        "=house_h * 0.55 + oring_cs * 0.7 + oring_cs / 2 * -1.000000"
+       ],
+       [
+        "=house_d / 2 - oring_cs * 0.8 + oring_cs / 2 + oring_cs / 2 * 0.382683",
+        "=house_h * 0.55 + oring_cs * 0.7 + oring_cs / 2 * -0.923880"
+       ],
+       [
+        "=house_d / 2 - oring_cs * 0.8 + oring_cs / 2 + oring_cs / 2 * 0.707107",
+        "=house_h * 0.55 + oring_cs * 0.7 + oring_cs / 2 * -0.707107"
+       ],
+       [
+        "=house_d / 2 - oring_cs * 0.8 + oring_cs / 2 + oring_cs / 2 * 0.923880",
+        "=house_h * 0.55 + oring_cs * 0.7 + oring_cs / 2 * -0.382683"
+       ]
+      ],
+      "angle": 360.0,
+      "z": 0.0,
+      "sketch": "",
+      "axis": "V"
+     },
+     "op": "union",
+     "suppressed": false,
+     "tag": {
+      "key": "O-링",
+      "aliases": [
+       "패킹",
+       "오링"
+      ],
+      "dims": {},
+      "user": true
+     }
+    }
+   ],
+   "placement": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rz": 0.0
+   },
+   "material": "실리콘",
+   "color": null,
+   "hidden": false
+  },
+  {
+   "name": "칼날",
+   "features": [
+    {
+     "id": "f1",
+     "type": "pad",
+     "name": "가운데 판",
+     "params": {
+      "profile": "circle",
+      "w": 50.0,
+      "h": 30.0,
+      "d": "=hub_d",
+      "pts": [],
+      "x": 0.0,
+      "y": 0.0,
+      "z": "=blade_z",
+      "depth": "=blade_t",
+      "draft": 0.0,
+      "sketch": "",
+      "mid": 0.0,
+      "reverse": 0.0
+     },
+     "op": "union",
+     "suppressed": false,
+     "tag": {
+      "key": "가운데 판",
+      "aliases": [
+       "허브",
+       "칼날 판"
+      ],
+      "dims": {
+       "d": "지름"
+      },
+      "user": true
+     }
+    },
+    {
+     "id": "f2",
+     "type": "axis",
+     "name": "위 날 방향",
+     "params": {
+      "ox": 0.0,
+      "oy": 0.0,
+      "oz": "=blade_z + blade_t / 2",
+      "xx": 1.0,
+      "xy": 0.0,
+      "xz": 0.0,
+      "yx": 0.0,
+      "yy": 1.0,
+      "yz": 0.0,
+      "rx": 0.0,
+      "ry": 0.0,
+      "rz": "=0 * 360 / blade_n",
+      "base": ""
+     },
+     "op": "union",
+     "suppressed": false
+    },
+    {
+     "id": "f3",
+     "type": "axis",
+     "name": "위 날 꺾임",
+     "params": {
+      "ox": "=bend_at",
+      "oy": 0.0,
+      "oz": 0.0,
+      "xx": 1.0,
+      "xy": 0.0,
+      "xz": 0.0,
+      "yx": 0.0,
+      "yy": 1.0,
+      "yz": 0.0,
+      "rx": 0.0,
+      "ry": "=-bend_up",
+      "rz": 0.0,
+      "base": "f2"
+     },
+     "op": "union",
+     "suppressed": false
+    },
+    {
+     "id": "f4",
+     "type": "sketch",
+     "name": "위 날 모양",
+     "params": {
+      "plane": "f3",
+      "sk": {
+       "pts": [
+        [
+         0.0,
+         0.0
+        ],
+        [
+         1.0,
+         1.0
+        ],
+        [
+         2.0,
+         0.0
+        ],
+        [
+         3.0,
+         1.0
+        ]
+       ],
+       "lines": [
+        [
+         0,
+         1
+        ],
+        [
+         1,
+         2
+        ],
+        [
+         2,
+         3
+        ],
+        [
+         3,
+         0
+        ]
+       ],
+       "circles": [],
+       "arcs": [],
+       "splines": [],
+       "cons": [
+        [
+         "x",
+         0,
+         "=0"
+        ],
+        [
+         "y",
+         0,
+         "=-blade_w / 2"
+        ],
+        [
+         "x",
+         1,
+         "=(blade_r - bend_at) / cos(radians(bend_up))"
+        ],
+        [
+         "y",
+         1,
+         "=-blade_w * 0.18"
+        ],
+        [
+         "x",
+         2,
+         "=(blade_r - bend_at) / cos(radians(bend_up))"
+        ],
+        [
+         "y",
+         2,
+         "=blade_w * 0.32"
+        ],
+        [
+         "x",
+         3,
+         "=0"
+        ],
+        [
+         "y",
+         3,
+         "=blade_w / 2"
+        ]
+       ],
+       "fixed": [],
+       "axes": []
+      }
+     },
+     "op": "union",
+     "suppressed": false
+    },
+    {
+     "id": "f5",
+     "type": "pad",
+     "name": "위 날",
+     "params": {
+      "profile": "rect",
+      "w": 50.0,
+      "h": 30.0,
+      "d": 40.0,
+      "pts": [],
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0,
+      "depth": "=blade_t",
+      "draft": 0.0,
+      "sketch": "f4",
+      "mid": 1.0,
+      "reverse": 0.0
+     },
+     "op": "union",
+     "suppressed": false,
+     "tag": {
+      "key": "위 날",
+      "aliases": [
+       "위 날개",
+       "날"
+      ],
+      "dims": {
+       "depth": "두께"
+      },
+      "user": true
+     }
+    },
+    {
+     "id": "f6",
+     "type": "cpattern",
+     "name": "위 날 배열",
+     "params": {
+      "feature": "f5",
+      "n": "=blade_n / 3",
+      "angle": 360.0,
+      "axis": "Z",
+      "cx": 0.0,
+      "cy": 0.0
+     },
+     "op": "union",
+     "suppressed": false,
+     "tag": {
+      "key": "위 날 배열",
+      "aliases": [
+       "날 수",
+       "날 개수"
+      ],
+      "dims": {
+       "n": "날 수(반)"
+      },
+      "user": true
+     }
+    },
+    {
+     "id": "f7",
+     "type": "axis",
+     "name": "평날 방향",
+     "params": {
+      "ox": 0.0,
+      "oy": 0.0,
+      "oz": "=blade_z + blade_t / 2",
+      "xx": 1.0,
+      "xy": 0.0,
+      "xz": 0.0,
+      "yx": 0.0,
+      "yy": 1.0,
+      "yz": 0.0,
+      "rx": 0.0,
+      "ry": 0.0,
+      "rz": "=1 * 360 / blade_n",
+      "base": ""
+     },
+     "op": "union",
+     "suppressed": false
+    },
+    {
+     "id": "f8",
+     "type": "axis",
+     "name": "평날 꺾임",
+     "params": {
+      "ox": "=bend_at",
+      "oy": 0.0,
+      "oz": 0.0,
+      "xx": 1.0,
+      "xy": 0.0,
+      "xz": 0.0,
+      "yx": 0.0,
+      "yy": 1.0,
+      "yz": 0.0,
+      "rx": 0.0,
+      "ry": "=0",
+      "rz": 0.0,
+      "base": "f7"
+     },
+     "op": "union",
+     "suppressed": false
+    },
+    {
+     "id": "f9",
+     "type": "sketch",
+     "name": "평날 모양",
+     "params": {
+      "plane": "f8",
+      "sk": {
+       "pts": [
+        [
+         0.0,
+         0.0
+        ],
+        [
+         1.0,
+         1.0
+        ],
+        [
+         2.0,
+         0.0
+        ],
+        [
+         3.0,
+         1.0
+        ]
+       ],
+       "lines": [
+        [
+         0,
+         1
+        ],
+        [
+         1,
+         2
+        ],
+        [
+         2,
+         3
+        ],
+        [
+         3,
+         0
+        ]
+       ],
+       "circles": [],
+       "arcs": [],
+       "splines": [],
+       "cons": [
+        [
+         "x",
+         0,
+         "=0"
+        ],
+        [
+         "y",
+         0,
+         "=-blade_w / 2"
+        ],
+        [
+         "x",
+         1,
+         "=(blade_r - bend_at) / cos(radians(0))"
+        ],
+        [
+         "y",
+         1,
+         "=-blade_w * 0.18"
+        ],
+        [
+         "x",
+         2,
+         "=(blade_r - bend_at) / cos(radians(0))"
+        ],
+        [
+         "y",
+         2,
+         "=blade_w * 0.32"
+        ],
+        [
+         "x",
+         3,
+         "=0"
+        ],
+        [
+         "y",
+         3,
+         "=blade_w / 2"
+        ]
+       ],
+       "fixed": [],
+       "axes": []
+      }
+     },
+     "op": "union",
+     "suppressed": false
+    },
+    {
+     "id": "f10",
+     "type": "pad",
+     "name": "평날",
+     "params": {
+      "profile": "rect",
+      "w": 50.0,
+      "h": 30.0,
+      "d": 40.0,
+      "pts": [],
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0,
+      "depth": "=blade_t",
+      "draft": 0.0,
+      "sketch": "f9",
+      "mid": 1.0,
+      "reverse": 0.0
+     },
+     "op": "union",
+     "suppressed": false,
+     "tag": {
+      "key": "평날",
+      "aliases": [
+       "평날개",
+       "날"
+      ],
+      "dims": {
+       "depth": "두께"
+      },
+      "user": true
+     }
+    },
+    {
+     "id": "f11",
+     "type": "cpattern",
+     "name": "평날 배열",
+     "params": {
+      "feature": "f10",
+      "n": "=blade_n / 3",
+      "angle": 360.0,
+      "axis": "Z",
+      "cx": 0.0,
+      "cy": 0.0
+     },
+     "op": "union",
+     "suppressed": false,
+     "tag": {
+      "key": "평날 배열",
+      "aliases": [
+       "날 수",
+       "날 개수"
+      ],
+      "dims": {
+       "n": "날 수(반)"
+      },
+      "user": true
+     }
+    },
+    {
+     "id": "f12",
+     "type": "axis",
+     "name": "아래 날 방향",
+     "params": {
+      "ox": 0.0,
+      "oy": 0.0,
+      "oz": "=blade_z + blade_t / 2",
+      "xx": 1.0,
+      "xy": 0.0,
+      "xz": 0.0,
+      "yx": 0.0,
+      "yy": 1.0,
+      "yz": 0.0,
+      "rx": 0.0,
+      "ry": 0.0,
+      "rz": "=2 * 360 / blade_n",
+      "base": ""
+     },
+     "op": "union",
+     "suppressed": false
+    },
+    {
+     "id": "f13",
+     "type": "axis",
+     "name": "아래 날 꺾임",
+     "params": {
+      "ox": "=bend_at",
+      "oy": 0.0,
+      "oz": 0.0,
+      "xx": 1.0,
+      "xy": 0.0,
+      "xz": 0.0,
+      "yx": 0.0,
+      "yy": 1.0,
+      "yz": 0.0,
+      "rx": 0.0,
+      "ry": "=bend_down",
+      "rz": 0.0,
+      "base": "f12"
+     },
+     "op": "union",
+     "suppressed": false
+    },
+    {
+     "id": "f14",
+     "type": "sketch",
+     "name": "아래 날 모양",
+     "params": {
+      "plane": "f13",
+      "sk": {
+       "pts": [
+        [
+         0.0,
+         0.0
+        ],
+        [
+         1.0,
+         1.0
+        ],
+        [
+         2.0,
+         0.0
+        ],
+        [
+         3.0,
+         1.0
+        ]
+       ],
+       "lines": [
+        [
+         0,
+         1
+        ],
+        [
+         1,
+         2
+        ],
+        [
+         2,
+         3
+        ],
+        [
+         3,
+         0
+        ]
+       ],
+       "circles": [],
+       "arcs": [],
+       "splines": [],
+       "cons": [
+        [
+         "x",
+         0,
+         "=0"
+        ],
+        [
+         "y",
+         0,
+         "=-blade_w / 2"
+        ],
+        [
+         "x",
+         1,
+         "=(blade_r - bend_at) / cos(radians(bend_down))"
+        ],
+        [
+         "y",
+         1,
+         "=-blade_w * 0.18"
+        ],
+        [
+         "x",
+         2,
+         "=(blade_r - bend_at) / cos(radians(bend_down))"
+        ],
+        [
+         "y",
+         2,
+         "=blade_w * 0.32"
+        ],
+        [
+         "x",
+         3,
+         "=0"
+        ],
+        [
+         "y",
+         3,
+         "=blade_w / 2"
+        ]
+       ],
+       "fixed": [],
+       "axes": []
+      }
+     },
+     "op": "union",
+     "suppressed": false
+    },
+    {
+     "id": "f15",
+     "type": "pad",
+     "name": "아래 날",
+     "params": {
+      "profile": "rect",
+      "w": 50.0,
+      "h": 30.0,
+      "d": 40.0,
+      "pts": [],
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0,
+      "depth": "=blade_t",
+      "draft": 0.0,
+      "sketch": "f14",
+      "mid": 1.0,
+      "reverse": 0.0
+     },
+     "op": "union",
+     "suppressed": false,
+     "tag": {
+      "key": "아래 날",
+      "aliases": [
+       "아래 날개",
+       "날"
+      ],
+      "dims": {
+       "depth": "두께"
+      },
+      "user": true
+     }
+    },
+    {
+     "id": "f16",
+     "type": "cpattern",
+     "name": "아래 날 배열",
+     "params": {
+      "feature": "f15",
+      "n": "=blade_n / 3",
+      "angle": 360.0,
+      "axis": "Z",
+      "cx": 0.0,
+      "cy": 0.0
+     },
+     "op": "union",
+     "suppressed": false,
+     "tag": {
+      "key": "아래 날 배열",
+      "aliases": [
+       "날 수",
+       "날 개수"
+      ],
+      "dims": {
+       "n": "날 수(반)"
+      },
+      "user": true
+     }
+    },
+    {
+     "id": "f17",
+     "type": "hole",
+     "name": "축 구멍",
+     "params": {
+      "d": "=shaft_d * 0.75 + 0.02",
+      "x": 0.0,
+      "y": 0.0
+     },
+     "op": "union",
+     "suppressed": false,
+     "tag": {
+      "key": "칼날 축 구멍",
+      "aliases": [
+       "가운데 구멍"
+      ],
+      "dims": {
+       "d": "구멍 지름"
+      },
+      "user": true
+     }
+    }
+   ],
+   "placement": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "rz": 0.0
+   },
+   "material": "스테인리스",
+   "color": null,
+   "hidden": false
+  },
+  {
+   "name": "용기",
+   "features": [
+    {
+     "id": "f1",
+     "type": "jar_body",
+     "name": "용기 몸통",
+     "params": {
+      "cap": "=cap",
+      "bot_a": "=bot_a",
+      "top_a": "=top_a",
+      "n_bot": "=n_bot",
+      "n_top": "=n_top",
+      "wall": "=wall",
+      "floor_t": "=floor_t",
+      "fill": "=fill",
+      "rib_n": "=rib_n",
+      "rib_d": 6.0,
+      "rib_t": 3.0,
+      "rib_h": 0.6,
+      "rib_draft": 1.0,
+      "spout_l": "=spout_l",
+      "spout_w": 50.0,
+      "spout_h": 30.0,
+      "handle": 1.0,
+      "handle_w": "=handle_w",
+      "handle_t": 14.0,
+      "handle_b": 24.0,
+      "grad_step": 0.25,
+      "blade_d": "=blade_d",
+      "ring_d": 76.0,
+      "ring_h": 12.0,
+      "m": 48.0
+     },
+     "op": "union",
+     "suppressed": false,
+     "tag": {
+      "key": "용기 몸통",
+      "aliases": [
+       "믹서기 용기",
+       "블렌더 용기",
+       "저그",
+       "jar",
+       "용기"
+      ],
+      "dims": {
+       "cap": "용량",
+       "bot_a": "바닥 반폭",
+       "top_a": "윗 반폭",
+       "wall": "벽 두께",
+       "rib_n": "리브 개수",
+       "spout_l": "주둥이 길이",
+       "handle_w": "손잡이 폭",
+       "blade_d": "칼날 구멍 지름"
+      },
+      "user": true
+     }
+    }
+   ],
+   "placement": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 20.0,
+    "rz": 0.0
+   },
+   "material": "트라이탄",
+   "color": null,
+   "hidden": false
+  }
+ ],
+ "kin": {
+  "joints": [
+   {
+    "id": "J1",
+    "type": "revolute",
+    "base": null,
+    "move": "칼날",
+    "o": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "d": [
+     0.0,
+     0.0,
+     1.0
+    ],
+    "follow": [
+     "칼날 축",
+     "아래 커플링"
+    ],
+    "name": "칼날 회전"
+   }
+  ],
+  "laws": {
+   "J1": "360*1*t"
+  }
+ },
+ "library": [
+  {
+   "template": "믹서기 칼날 세트",
+   "values": {
+    "blade_n": 6,
+    "blade_r": 40.0,
+    "blade_w": 10.0,
+    "blade_t": 1.5,
+    "bend_up": 20.0,
+    "bend_down": 15.0,
+    "hub_d": 22.0,
+    "shaft_d": 8.0,
+    "brg_od": 22.0,
+    "brg_w": 7.0,
+    "house_d": 44.0,
+    "house_h": 30.0,
+    "oring_cs": 2.4,
+    "coup_d": 30.0,
+    "coup_h": 10.0,
+    "coup_teeth": 6,
+    "bend_at": 8.0,
+    "blade_flat": 1,
+    "house_rise": 6.0
+   },
+   "parts": [
+    "아래 커플링",
+    "칼날 축",
+    "베어링 아래",
+    "베어링 위",
+    "베어링 하우징",
+    "O-링",
+    "칼날"
+   ]
+  }
+ ],
+ "jar_z": 20.0
+}

@@ -1,0 +1,22 @@
+PASS 분할 YZ x>5 남김 
+PASS 분할 부피 15×20×10 
+PASS 분할 XY 아래쪽 
+PASS 분할 기준면으로 
+PASS 분할 없는 평면은 그 작업만 빨강 
+PASS 사용자 패턴 구멍 4개 
+PASS 사용자 패턴 돌출 복사(위로 쌓기) 
+PASS 사용자 패턴 점 없음은 오류 
+PASS 옮기기 
+PASS Z 90° 돌리기 → 20×40 
+PASS 크기 2배 → 부피 8배 
+PASS 크기 0 은 오류 
+PASS 떨어진 작은 덩어리 지움 
+PASS 2개 남김 
+PASS 기준 축으로 원형 패턴(구멍 4개) 
+PASS 기준 축이 ctx 에 
+PASS 기준점 저장 · 모양 그대로 
+PASS 방향 0 축은 오류 
+PASS 없는(뒤에 있는) 축은 오류 
+PASS 식 값(=L*2) 
+
+20/20 ALL PASS

@@ -1,5 +1,5 @@
-; 휴티아 설치 마법사 (Inno Setup 6) — ISCC setup.iss  (먼저 build.sh 로 dist\HuTIA 를 만든다)
-#define Ver "0.4"
+﻿; 휴티아 설치 마법사 (Inno Setup 6) — ISCC setup.iss  (먼저 build.sh 로 dist\HuTIA 를 만든다)
+#define Ver "0.6.1"
 
 [Setup]
 AppId={{B7A4E2C9-3D51-4F6A-9E8B-HUTIA0000001}
@@ -34,6 +34,9 @@ Name: "desktopicon"; Description: "{cm:CreateDesktopIcon}"; GroupDescription: "{
 [Files]
 Source: "dist\HuTIA\*"; DestDir: "{app}"; Flags: ignoreversion recursesubdirs createallsubdirs
 Source: "LICENSES.txt"; DestDir: "{app}"; Flags: ignoreversion
+Source: "engine\ffmpeg.exe"; DestDir: "{app}\engine"; Flags: ignoreversion
+Source: "engine\FFmpeg_LICENSE.txt"; DestDir: "{app}\engine"; Flags: ignoreversion
+Source: "examples\*.hutia"; DestDir: "{app}\examples"; Flags: ignoreversion
 
 [Icons]
 Name: "{group}\휴티아"; Filename: "{app}\HuTIA.exe"
